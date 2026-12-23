@@ -1,0 +1,38 @@
+when,found_by,repo,stars,commit,example_tool,tool_location,blocking_call,tools_flagged
+normal use,scanner,awslabs/mcp,10062,732e1def916c7e871847ec3462daa6c1ae0b248c,execute_query,src/prometheus-mcp-server/awslabs/prometheus_mcp_server/server.py:480,requests.Session().send at src/prometheus-mcp-server/awslabs/prometheus_mcp_server/server.py:303,17
+normal use,reading a random sample,MarkusPfundstein/mcp-obsidian,4588,5ee0b84fa8319fd2fdf0db0ee1febb065e712a15,call_tool,src/mcp_obsidian/server.py:67,requests to the Obsidian REST API,
+normal use,reading a random sample,Taxuspt/garmin_mcp,1668,479a332f621787fc84123039c2abab5f4eb4a993,get_fitnessage_data,src/garmin_mcp/training.py:878,garminconnect (network),
+normal use,scanner,Rimagination/scansci-pdf,1339,41c6388cbee19b011235e25bde9fe343c23a8b87,get_paper_metadata,src/scansci_pdf/mcp_server.py:121,requests.get at src/scansci_pdf/institutional/sources/unpaywall.py:36,1
+normal use,scanner,diivi/aseprite-mcp,1262,a7cda6ae73e288007df83e0b100248b26dc57d3f,compare_snapshots,aseprite_mcp/tools/snapshots.py:99,subprocess.run at aseprite_mcp/core/commands.py:75,132
+normal use,scanner,runesleo/x-reader,1043,70346fb04435c406811d8d775a7b9708878e9095,read_url,x_reader/mcp_server.py:53,requests.post at x_reader/fetchers/youtube.py:347,1
+normal use,scanner,rohitg00/kubectl-mcp-server,978,c825c2b261ca0e05a0ad226ef2b348881cc40a9a,create_backup,kubectl_mcp_tool/tools/backup.py:722,subprocess.run at kubectl_mcp_tool/crd_detector.py:143,35
+normal use,reading a random sample,disler/just-prompt,735,8e6e188b21df939d890f05237fd7c20133b659b2,call_tool,src/just_prompt/server.py:155,waits for LLM providers in a thread pool with future.result(),
+normal use,scanner,zinja-coder/apktool-mcp-server,724,12bb33134af905923a0a58643dcc35fd694ad6f6,health_check,apktool_mcp_server.py:289,subprocess.run at apktool_mcp_server.py:235,3
+normal use,reading a random sample,coleam00/mcp-mem0,685,22fb7af0432e15fbe379ad7c7c7beac911fa2648,search_memories,src/main.py:96,mem0 Memory.search (embedding and database),
+normal use,scanner,hald/things-mcp,668,ca4a569d97a3843ce1084f09171b86ada746013a,add_todo,src/things_mcp/server.py:788,subprocess.run at src/things_mcp/url_scheme.py:36,9
+normal use,reading a random sample,redis/mcp-redis,652,4171db8ba6675c46ad1a7e9a3d1674b0fdf68e95,rpop,src/tools/list.py:111,synchronous redis client,
+normal use,reading a random sample,chroma-core/chroma-mcp,606,98ff67589bdcc31b730a5415ff9529433f949077,chroma_add_documents,src/chroma_mcp/server.py:333,chromadb client (embedding and database),
+normal use,reading a random sample,MxIris-Reverse-Engineering/ida-mcp-server,548,74e2eb8082e4329b11a27ec420f46fbec16c8d9f,call_tool,src/mcp_server_ida/server.py:1016,socket request to IDA Pro,
+normal use,scanner,lamaalrajih/kicad-mcp,545,98c9ea41cb393393a8bafd157a93e84431e00afb,export_bom_csv,kicad_mcp/tools/bom_tools.py:162,subprocess.run at kicad_mcp/tools/bom_tools.py:726,3
+normal use,scanner,Accenture/mcp-bench,521,7a8eaeae83a842a2949080acc5473f65e1569daf,get_current_weather_tool,mcp_servers/weather_mcp/server.py:106,requests.get at mcp_servers/weather_mcp/server.py:16,19
+normal use,scanner,salitronic/eda-agent,518,3a606c6f6bcebccd7253684e84680e8e6f562e18,pcb_set_view_configuration,src/eda_agent/tools/pcb.py:1443,time.sleep at src/eda_agent/ui/windows.py:919,39
+normal use,reading a random sample,jkawamoto/mcp-youtube-transcript,513,9c74eeb135d958ee4ee7d660af61a63d188b9e09,get_timed_transcript,src/mcp_youtube_transcript/__init__.py:264,transcript download (network),
+normal use,reading a random sample,MarkusPfundstein/mcp-gsuite,490,af509cf2d608537d69fd80981672c97a94116f05,call_tool,src/mcp_gsuite/server.py:137,Google API client (network),
+normal use,reading a random sample,RichardHan/mssql_mcp_server,407,ac8d7faf8a0e7fba9c63d7e2341abf0d93d047de,call_tool,src/mssql_mcp_server/server.py:375,pymssql (database),
+normal use,reading a random sample,Alex2Yang97/yahoo-finance-mcp,378,b9c176547d3797b2196adeba0210ae67861ac589,get_holder_info,server.py:291,yfinance (network),
+normal use,scanner,carterlasalle/mac_messages_mcp,350,5ab9bb03e7ab58b9ef7d8627b5df36718e8a77c9,tool_send_message,mac_messages_mcp/server.py:241,time.sleep at mac_messages_mcp/messages.py:1223,1
+normal use,scanner,volcengine/mcp-server,336,f3f627d03cd32ba970bc299aff608d9fb9da1dd6,list_workspace,server/mcp_server_metrics/src/mcp_server_metrics/server.py:92,requests.request at server/mcp_server_metrics/src/mcp_server_metrics/api.py:61,10
+normal use,scanner,codeofaxel/Kiln,318,27e067c951503b666152df6608a4cc618555dd43,check_orientation,kiln/src/kiln/server.py:19089,urllib.request.urlopen at kiln/src/kiln/server.py:25008,1
+normal use,scanner,disler/aider-mcp-server,311,b2516fa466d0d851932da92ee6d0e66946db9efc,call_tool,src/aider_mcp_server/server.py:319,subprocess.check_output at src/aider_mcp_server/atoms/tools/aider_ai_code.py:48,1
+normal use,scanner,jacepark12/ticktick-mcp,301,f8100993c1a380066dc03ef350cbc874f884976c,get_projects,ticktick_mcp/src/server.py:116,requests.get at ticktick_mcp/src/ticktick_client.py:149,22
+first call only (then cached),scanner,saidsurucu/borsa-mcp,741,e3b45b22dafa703135afa84a1dc92973603a56f1,search_symbol,unified_mcp_server.py:261,requests.Session().get at providers/tefas_provider.py:54,3
+first call only (then cached),scanner,elara-labs/code-context-engine,476,75071156e08a145fab17c8ce30bb5f418286f434,call_tool,src/context_engine/integration/mcp_server.py:942,httpx.get at src/context_engine/pricing.py:129,1
+first call only (then cached),scanner,Comfy-Org/comfy-mcp,428,e71ed2db72712034dfda29c5d63f8f31b8a87a67,generate_image,src/comfy_mcp/server.py:4925,subprocess.run at src/comfy_mcp/server.py:1117,1
+first call only (then cached),scanner,vishalsachdev/canvas-mcp,356,40074bdd9d8d48990b54903f85663a8b18775342,execute_typescript,src/canvas_mcp/tools/code_execution.py:710,subprocess.run at src/canvas_mcp/tools/code_execution.py:555,1
+first call only (then cached),scanner,rhel-lightspeed/linux-mcp-server,337,3a0e72933ce72e0a8c9354e06536df66e0fce51c,run_script_interactive,src/linux_mcp_server/tools/run_script.py:335,httpx.Client().get at src/linux_mcp_server/gatekeeper/pricing.py:98,3
+rare or very short,scanner,samuelgursky/davinci-resolve-mcp,4946,7323ae1d271489469fe8cb93079e676a6fca0eae,media_analysis,src/server.py:28533,time.sleep at src/utils/running_servers.py:65,1
+rare or very short,scanner,stickerdaniel/linkedin-mcp-server,4592,8f12c5ce31c77807a7f1d78e5ab1468728dd414d,close_session,linkedin_mcp_server/server.py:382,urllib.request.urlopen at linkedin_mcp_server/error_diagnostics.py:274,30
+rare or very short,scanner,ffroliva/gflow-cli,2503,14ecb78ace9645a38de26286e4b2be6e53875897,gflow_decompose_image_layers,src/gflow_cli/mcp/image_layer_tools.py:169,time.sleep at src/gflow_cli/data/store.py:328,15
+rare or very short,scanner,U-C4N/Autocad-MCP,690,1a8c3415a83bfdbfd491211fb30ffc43b16c291e,drawing_deliver,server.py:8929,subprocess.run at engineering/delivery.py:155,1
+rare or very short,scanner,AmajinXLab/gemini-pc-agent,410,966fe6705106a20e97bc6c3fd85c1b9d28fbf412,run_command,server.py:602,time.sleep at security.py:213,1
+not confirmed,scanner,KyaniteLabs/kinocut,328,d9fa166bf677f6e29ede45be929c493094c7580e,sound_voice_batch,kinocut/server_tools_sound.py:45,subprocess.run at kinocut_sound/public/dub_process.py:46,2

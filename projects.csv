@@ -1,0 +1,292 @@
+repo,stars,commit,framework,tools,async_tools,async_never_await,async_reach_blocking,sync_tools,sync_reach_blocking
+headroomlabs-ai/headroom,82499,28b03933cebde35596cd806410e61ea5d577f54a,lowlevel,0,0,0,0,0,0
+zylon-ai/private-gpt,57694,a140cf5cc7f1dd70fcf3378c9033d00d2e2205e5,,0,0,0,0,0,0
+PrefectHQ/fastmcp,29095,786a4db83ead68a0009074cebddda29b7309b131,fastmcp lowlevel mcp2,31,4,1,0,27,4
+modelcontextprotocol/python-sdk,25233,528341bdd3b0a60b68823050865b18243e6c49ac,lowlevel mcp2,107,30,12,0,77,1
+zhouxiaoka/autoclip,24912,43cf72f1c20650534d50eec01764f3bb86095cc3,lowlevel mcp1 mcp2,0,0,0,0,0,0
+Evil0ctal/Douyin_TikTok_Download_API,22111,f8333fe68d088d99df334adf1153df94c632d892,lowlevel mcp2,0,0,0,0,0,0
+rocketride-org/rocketride-server,19805,e80d771617dcdf7b90ca1cf8b80e30a3a137dcbc,lowlevel,0,0,0,0,0,0
+kajisho5/ffmpeg-skill,18582,6e452fe4f3f1d15787a02c061e4a7736bf1fa2b6,,0,0,0,0,0,0
+0x4m4/hexstrike-ai,16508,d689933ff579d839c676c82b231f8e98326c5f04,mcp1,151,0,0,0,151,0
+budtmo/docker-android,16337,0cffb85266f2ddc86fcdeb9bf7c5d98c1c4dedad,fastmcp,6,0,0,0,6,6
+CursorTouch/Windows-MCP,13170,a189260a10759d0ae1f53aa32c06b9d0c2b097d1,fastmcp,21,2,0,0,19,3
+BeehiveInnovations/pal-mcp-server,11933,7afc7c1cc96e23992c8f105f960132c657883bb1,lowlevel,1,1,0,0,0,0
+mutonby/openshorts,10793,5692dfe5653fa0e0e35267ac898ba99b6a045667,,0,0,0,0,0,0
+awslabs/mcp,10062,732e1def916c7e871847ec3462daa6c1ae0b248c,fastmcp lowlevel mcp1 mcp2,472,380,129,17,92,3
+beenuar/AiSOC,9463,3bb7835833d05d43b031d9c89f60dc98b1716c5b,,0,0,0,0,0,0
+FlorianBruniaux/claude-code-ultimate-guide,7762,e403971f36c78cac1e22ce270be03865b9492c96,,0,0,0,0,0,0
+jacob-bd/gemini-notebook-mcp-cli,6772,6d3a702f86e941dd62af285cda80dd8900d29551,fastmcp,0,0,0,0,0,0
+agent-infra/sandbox,6502,3eccd0a2f370d8b85dfac3aaca4affcdabb80717,,0,0,0,0,0,0
+Q00/ouroboros,6452,8bc53cc6bb75f17e545a09f41b979038586c7874,lowlevel mcp2,0,0,0,0,0,0
+sooperset/mcp-atlassian,6244,3a264665cbe7c9a4a1dedf67ddb5e7f9b3340567,fastmcp lowlevel,98,98,0,0,0,0
+JerBouma/FinanceToolkit,5662,98a105e7c7fc27e7cb2f205cdfe39634da008350,fastmcp lowlevel mcp1,0,0,0,0,0,0
+atilaahmettaner/tradingmcp,5426,898ccd33fcefedd9df80b4bc111e35a81adc8938,mcp1,13,3,0,0,10,6
+aipotheosis-labs/aci,4948,ba14b1916eff02b4cd9dcd5ce8ba879d209c7df7,,0,0,0,0,0,0
+samuelgursky/davinci-resolve-mcp,4946,7323ae1d271489469fe8cb93079e676a6fca0eae,lowlevel mcp1,427,1,0,1,426,72
+stickerdaniel/linkedin-mcp-server,4592,8f12c5ce31c77807a7f1d78e5ab1468728dd414d,fastmcp,33,33,1,30,0,0
+MarkusPfundstein/mcp-obsidian,4588,5ee0b84fa8319fd2fdf0db0ee1febb065e712a15,lowlevel,1,1,1,0,0,0
+CodeGraphContext/CodeGraphContext,4507,2148986db87ee15b8c718714d1ebd9251c4e73c2,lowlevel,0,0,0,0,0,0
+open-webui/mcpo,4449,355e38bfa341099088af3a8e986dbc605a70e6ad,,0,0,0,0,0,0
+haris-musa/excel-mcp-server,4434,0cbaddfc5ead4b6704769cab24adc7ba9b54395e,mcp2,0,0,0,0,0,0
+raullenchai/Rapid-MLX,4287,a6dc140991ba41d69582ef3122766e8dbb0eccdf,,0,0,0,0,0,0
+mixelpixx/KiCAD-MCP-Server,4084,3eecdf3679eeab273f65cb96e241bc5893e321bb,,0,0,0,0,0,0
+googleanalytics/google-analytics-mcp,4042,f4db7102c6c7d8e5203da2b3bb9d1f128b201279,lowlevel,0,0,0,0,0,0
+samugit83/redamon,3920,c0dc5f833dc84e791175e0072c5b0001efd95eb7,fastmcp,24,0,0,0,24,20
+aws/agent-toolkit-for-aws,3862,854f7d923d2a5f61457c5df69d52f254afc3e476,,0,0,0,0,0,0
+neka-nat/freecad-mcp,3843,987dfb4b929535db18e69bd5b714b905e94e9af4,lowlevel mcp1 mcp2,0,0,0,0,0,0
+taylorwilsdon/google_workspace_mcp,3690,012da39fb452e25f28df13f13c3a1d69214f778f,fastmcp lowlevel,112,112,1,0,0,0
+snyk/agent-scan,3386,5f13dabab18b0aae4e65f841640d475a49a409cc,mcp1,8,0,0,0,8,0
+blazickjp/arxiv-mcp-server,3356,1ee85601ebd3f3889254cc82489e0ea1a74bf30a,lowlevel,1,1,0,0,0,0
+av/harbor,3310,3d834d99c6bf40968992c7a31042e46d21f91049,lowlevel,0,0,0,0,0,0
+Vexa-ai/vexa,3113,6b26f7b921756d6db128d42cd70b4b7046381407,,0,0,0,0,0,0
+figma/mcp-server-guide,2653,e72fb1f3551281c6e044c1fc6fcdb7e70317ff1e,,0,0,0,0,0,0
+ffroliva/gflow-cli,2503,14ecb78ace9645a38de26286e4b2be6e53875897,lowlevel mcp2,41,41,4,15,0,0
+KevRojo/Dulus,2386,20537ebe529d7174838dfbf22380b6271fa416be,,0,0,0,0,0,0
+cranebeaker/coop-anything,2359,0d47b393a535cbc2c5ccd11dee05e7718ae11963,,0,0,0,0,0,0
+LetsFG/LetsFG,2348,bbc746ad70a206f60101d9a0a7dc2f6574416569,,0,0,0,0,0,0
+financial-datasets/mcp-server,2344,08e7a3dbb949d3d99bbd6d6f3a22e5f02973ec58,mcp1,11,11,0,0,0,0
+chigwell/telegram-mcp,2288,1f11e2c39183f9d52fede4c457a4706956107a7a,lowlevel mcp1,181,181,6,0,0,0
+everyinfra/everyinfra-agent-plugins,2173,09eb64365a5ee6e21d8b381c0727b57fc7ab9093,,0,0,0,0,0,0
+OpenOSINT/OpenOSINT,2123,3ba01b96c4523c29d0be6aeedfe6ca8a2cf802b9,lowlevel mcp1,8,8,0,0,0,0
+GongRzhe/Office-Word-MCP-Server,2114,a3bbbb6d6167e68cf855d73ef7dc6cd8cfbfedba,fastmcp,54,0,0,0,54,0
+googlecolab/colab-mcp,2041,b9ab3899e0f1fa493390b1fd6d54aa2e464ecdf1,fastmcp,0,0,0,0,0,0
+scenario-labs/blender-plugin,2041,d3889f51cf03da23b550f94cbd8d05276398c84e,,0,0,0,0,0,0
+thetahealth/mirobody,2022,f6438f842335ddceaf988280ee3f9f5e323a1f78,mcp2,0,0,0,0,0,0
+alexgaoth/awesome-reverse-engineered,1954,27b4f848b113573d203acf57cea4635311e4fc3c,,0,0,0,0,0,0
+Mcp-Brasil/mcp-brasil,1906,0ac8e1f006014257b945e08f661d8348e7b9a2ff,fastmcp,5,4,0,0,1,0
+timescale/pg-aiguide,1898,973ba41773a676669857252c3d84e650e66fcf4b,,0,0,0,0,0,0
+GongRzhe/Office-PowerPoint-MCP-Server,1864,3631ba2ec0c24504476f78bf74d329c9be11caaa,mcp1,37,0,0,0,37,0
+HexRaysSA/ida-mcp,1853,646f9198c91d7f169944cf19b017470834e2e922,,0,0,0,0,0,0
+mukul975/cve-mcp-server,1830,d666bac3743574cecc98bcbf524558c2bf0d8e61,mcp1,28,28,1,0,0,0
+patrickchugh/terravision,1717,e1163bec0c488221f43a4902f49b5522f75e4206,lowlevel mcp2,7,0,0,0,7,6
+waybarrios/vllm-mlx,1680,b3aa7e06451daf81b11077bdf59036404d582929,,0,0,0,0,0,0
+Taxuspt/garmin_mcp,1668,479a332f621787fc84123039c2abab5f4eb4a993,mcp1,161,161,160,0,0,0
+datagouv/datagouv-mcp,1651,a9765ec94afd28c040a9190650a99ead30a1037d,lowlevel mcp2,10,10,0,0,0,0
+MiniMax-AI/MiniMax-MCP,1620,2904f3333474cc020676b6c91676656bc4d03b3b,mcp2,9,0,0,0,9,9
+nickclyde/duckduckgo-mcp-server,1617,8182af3f2295017ca90527a924f48147fbf18d5b,lowlevel mcp2,3,3,1,0,0,0
+akfamily/aktools,1612,3ba775456c98f9dd87df234bc10e3aa626c473af,mcp2,2,0,0,0,2,0
+robotmcp/ros-mcp-server,1609,476591ac058f58cae810cc775e50b51f8d3d757c,fastmcp,31,1,0,0,30,2
+qdrant/mcp-server-qdrant,1590,8779c78bfd7d1ec1527e53d9802d625608188ed4,fastmcp,0,0,0,0,0,0
+elevenlabs/elevenlabs-mcp,1564,c6dc1688ead5e0e67cdcaa5e336bed647019340c,mcp1,27,0,0,0,27,0
+nduckmink/arkon,1546,5e4069df67b80b3ebcea1a4e841196b6f263d28e,fastmcp,0,0,0,0,0,0
+sirkirby/unifi-mcp,1474,51f526e1ad417a413ce15c461fa026241d6fd3fb,lowlevel mcp2,371,371,7,0,0,0
+H-mmer/pentest-agents,1465,41d49b644e1bc0f3031819410fc5406918360c4e,lowlevel,2,2,1,0,0,0
+Dataojitori/nocturne_memory,1458,6a1f11c883d9867be596d8dab3bdded83b4f18b8,lowlevel mcp1 mcp2,2,2,0,0,0,0
+designcomputer/mysql_mcp_server,1431,2f5b55f4262fd1769e2e57ecda15489b5cfafdca,lowlevel,1,1,0,0,0,0
+pipeboard-co/meta-ads-mcp,1416,5ba9b7da21aca61392d546f3b3d59ef05ea021a1,mcp1,40,40,2,0,0,0
+HG-ha/MTools,1409,d384797b86a56b8ba643b83813337259f473ac69,mcp2,7,0,0,0,7,0
+harishsg993010/damn-vulnerable-MCP-server,1398,cdc4c6b5b76353203effcb26058e50fa6067d3a6,mcp1,73,0,0,0,73,6
+chubbyguan/chubbyskills,1388,d066d7694d23045a39f8c3efc1b51ebb9ca7f867,,0,0,0,0,0,0
+2akouwu/reverify,1372,f32ea84ccd6bb2aff90eca711ccfdbf04e6b8923,,0,0,0,0,0,0
+datalayer/jupyter-mcp-server,1350,b63aa935e67cabbfc24b116a91b986f70bb4520e,lowlevel mcp2,19,19,0,0,0,0
+Rimagination/scansci-pdf,1339,41c6388cbee19b011235e25bde9fe343c23a8b87,mcp1 mcp2,24,4,4,1,20,15
+diivi/aseprite-mcp,1262,a7cda6ae73e288007df83e0b100248b26dc57d3f,mcp1,145,145,139,132,0,0
+Mibayy/token-savior,1257,9d407c5827e7ad3ffdd76f2bd939ff972e2d2e12,lowlevel,0,0,0,0,0,0
+refreshdotdev/web-eval-agent,1230,4e1ad6e2c76a5c9463939f9508fede1f20e10f67,mcp1,2,2,0,0,0,0
+jerry-ai-dev/MODULAR-RAG-MCP-SERVER,1229,f658c5a4011c8b826707a65a3b11ce9301b0626f,lowlevel,1,1,0,0,0,0
+atlassian/atlassian-mcp-server,1223,1b4f2d5304589c9a562753850150843bb4fea2a5,,0,0,0,0,0,0
+alpacahq/alpaca-mcp-server,1219,9daa38cc41d2327467b8dd83cceb06b457074cbc,fastmcp,14,14,0,0,0,0
+usamahz/cpu-performance-engineering,1178,d347f68e430b64d2f2a1d2f732f8fb5d29ba7d5a,lowlevel mcp2,2,2,0,0,0,0
+cisco-ai-defense/mcp-scanner,1163,cf95ca264953c66e5fa6fe3587e87eab46ac1af0,,0,0,0,0,0,0
+StanislavV01/pdfctx,1157,ec3e6fa6ab5c39874a1a60e5fb0469d00e228226,lowlevel mcp2,0,0,0,0,0,0
+whchien/ai-trader,1149,7681fe331fb638beab1ae20d3552c802bbaa9174,fastmcp,4,4,0,0,0,0
+emirmrkaljevic/usb-rea,1141,5ac7d9efbaeb1f72b0d3901300e63944649ec200,mcp1 mcp2,10,0,0,0,10,0
+borski/travel-hacking-toolkit,1131,94b1797d77f8d972bdceb6f932de1dfdce28f6f9,,0,0,0,0,0,0
+hujjun/mcd-saver-strategist,1127,6e2c462c1fd19ff446676034d5f290486942f8ec,,0,0,0,0,0,0
+ArcadeAI/arcade-mcp,1124,ab56a07c034230b949a40911976c495d315d2668,,0,0,0,0,0,0
+marc-shade/world-intel-mcp,1116,fdebf9a8de6e00ed688053dd647cafedc179708b,lowlevel,1,1,0,0,0,0
+agentic-community/mcp-gateway-registry,1104,c263fc5144ad6d7909c44ddac10b098e7e8b8850,fastmcp,15,8,0,0,7,6
+komako-workshop/digital-oracle,1092,db086afb13c1265ee4e9069879a400e720a6e5a3,,0,0,0,0,0,0
+open-webui/openapi-servers,1087,df86ff8ae5a1962f2c405bd888bf0a426f4e9e24,,0,0,0,0,0,0
+vstorm-co/agenticos,1087,9d9ecfb53899d8286a240a367d276c3b9d9b91ba,fastmcp lowlevel,6,6,1,0,0,0
+runesleo/x-reader,1043,70346fb04435c406811d8d775a7b9708878e9095,mcp1,4,4,2,1,0,0
+pathintegral-institute/mcpm.sh,1037,6690e05d56d227c9d3a6dfb002e9fc0f61391b4b,fastmcp,0,0,0,0,0,0
+xing5/mcp-google-sheets,1030,b2f98244590f1d0982505f4faa908731278ea998,mcp1,0,0,0,0,0,0
+johnhuang316/code-index-mcp,1005,543f028442d98109f8835c42e22b13f870b71be7,lowlevel mcp1,14,0,0,0,14,0
+neo4j-contrib/mcp-neo4j,1000,1c7ad0793b5f06b42b9c44f855c23eb2064c3bb7,fastmcp,40,24,0,0,16,0
+DevnorsAI/devnors-data-mcp,978,fc1d8ff34f1ba4def0d04b68ce46189bd17e9998,mcp1,46,46,0,0,0,0
+rohitg00/kubectl-mcp-server,978,c825c2b261ca0e05a0ad226ef2b348881cc40a9a,fastmcp lowlevel,209,53,0,35,156,108
+CursorTouch/Android-MCP,958,b5fd1b56de0eaa5b46d98361155548914b0fe6ac,fastmcp,0,0,0,0,0,0
+retentioneering/retentioneering-tools,955,7e4477a49fec4b1decb8b397d5cb6a1ed05a9801,mcp2,0,0,0,0,0,0
+Wh0am123/MCP-Kali-Server,913,00154c053845b2ec4c3eef49ad09dd9bb2d3b7aa,mcp1,12,0,0,0,12,0
+dondai1234/master-fetch,911,86d1b1329c0eed6133f29e3effe6a40a29f9dcdc,lowlevel mcp1,1,1,0,0,0,0
+utensils/mcp-nixos,909,12760b8e928839be51a807ec4f64de874bc4f83d,fastmcp,2,2,0,0,0,0
+riponcm/projectmem,903,d0d6f29d26e580d39640ed6c82a88f61d99eb739,mcp1 mcp2,19,0,0,0,19,8
+ariadng/metatrader-mcp-server,895,bd2ff591e32cb492fafefe74221d502dd78b71ef,mcp1,25,0,0,0,25,0
+zinja-coder/jadx-mcp-server,880,a8e5b7de4f7d7f9ef0ccea9d063631133105bd34,fastmcp,34,34,0,0,0,0
+xdevplatform/xmcp,876,63d34362d88ed9f94d54ccd5ecd5bb4d12e11759,fastmcp,0,0,0,0,0,0
+kontext-security/browser-use-mcp-server,850,a9864a400979e6e80fac9bff3e38adf3fa4e64cb,lowlevel,1,1,0,0,0,0
+jonigl/mcp-client-for-ollama,850,e50c85d19e71cc6ddc8175abf3800a457f726cab,,0,0,0,0,0,0
+golf-mcp/golf,848,e69982ba9837c707a0bf9d6d84db95cca0c24043,fastmcp lowlevel,0,0,0,0,0,0
+GMSSH/GMSSH,839,c7a96c52fb1f5db6400d77cd1d5f20e014dd2b44,,0,0,0,0,0,0
+mnemox-ai/idea-reality-mcp,839,83281b4cf7b66da8e80ad6e2527a154cefdaa480,fastmcp,1,1,0,0,0,0
+alexander-zuev/supabase-mcp-server,837,bca07008fe46cae791221c2ee30df034c963ec56,mcp1,12,12,0,0,0,0
+minhalvp/android-mcp-server,824,82d5f5460aec12623df576bca79751ae637b6da0,mcp2,0,0,0,0,0,0
+Sagargupta16/awesome-mcp-servers,814,7a7b28233af8076e4e49c25a6ee59c8ccde16632,,0,0,0,0,0,0
+daobataotie/CAD-MCP,804,daf7502951175e01aba9126a702400186ba2d4f9,mcp1,35,35,0,0,0,0
+GH05TCREW/MetasploitMCP,793,afc792d9ee17540f8a94349b20a3b203e6961a92,lowlevel mcp1,12,12,0,0,0,0
+caiovicentino/polymarket-mcp-server,786,c81ac99980b2afab21a2d739614bebc56c6f0532,lowlevel,1,1,0,0,0,0
+puran-water/autocad-mcp,785,4e5aa9c6480a2096f739ff191cc5b25306c90281,mcp1,8,8,0,0,0,0
+GreatScottyMac/context-portal,766,18bde469feb03c233d11c9a4941bd27bd859a5ff,fastmcp,30,30,29,0,0,0
+Aletheore/Aletheore,766,27fd90d24fa0299a6e8c08427724414f4ffbd7f7,mcp2,47,1,0,0,46,26
+ckreiling/mcp-server-docker,764,57a7df208fdc2362505835f670e53c66f3717c48,mcp2,19,0,0,0,19,0
+Env-Kit/envkit-releases,761,8144225d3f634b1d038aa3c46061ae379e22ecf9,,0,0,0,0,0,0
+wshobson/maverick-mcp,746,33840e6c424c1d51e2a108bdd613313684114145,fastmcp,0,0,0,0,0,0
+saidsurucu/borsa-mcp,741,e3b45b22dafa703135afa84a1dc92973603a56f1,fastmcp,24,24,1,3,0,0
+disler/just-prompt,735,8e6e188b21df939d890f05237fd7c20133b659b2,lowlevel,1,1,1,0,0,0
+zinja-coder/apktool-mcp-server,724,12bb33134af905923a0a58643dcc35fd694ad6f6,fastmcp,16,16,16,3,0,0
+jlumbroso/passage-of-time-mcp,721,5c119c55c99dbce9f402a340e0020eecf170d5b5,fastmcp,7,0,0,0,7,0
+YMuskrat/arcticdb_mcp,705,044c7cad4f0ed947f3ca35a6457ab22f9473ab2f,fastmcp,0,0,0,0,0,0
+anthropics/life-sciences,700,1d57d6e000365c9b15a8b8934a0d8fbe2f55b0de,,0,0,0,0,0,0
+U-C4N/Autocad-MCP,690,1a8c3415a83bfdbfd491211fb30ffc43b16c291e,fastmcp,260,260,8,1,0,0
+ryanfrigo/kalshi-ai-trading-bot,689,317c1d020d9a572fcc4182b32cd012cd0bb4ba8c,mcp1,11,11,0,0,0,0
+ggozad/haiku.rag,689,03977a547c4a1965fe17c86758838b04fdbc0d30,fastmcp,7,7,0,0,0,0
+semgrep/mcp,687,cade782501e611373844696edc2ceef31eb7e1f7,mcp1,1,0,0,0,1,0
+coleam00/mcp-mem0,685,22fb7af0432e15fbe379ad7c7c7beac911fa2648,mcp1,3,3,3,0,0,0
+abhiemj/manim-mcp-server,674,da23214426a56ce3ba4da39b0718d64cf97cd23c,mcp1,2,0,0,0,2,1
+Coolver/home-assistant-vibecode-agent,669,170d77ea5490a7e4235c07e6b38e48361594143d,,0,0,0,0,0,0
+hald/things-mcp,668,ca4a569d97a3843ce1084f09171b86ada746013a,fastmcp,27,27,27,9,0,0
+gogoymh/auto-ontology-mcp,661,b794ce5efbca76c5ca3bc5acb8b60eee0eef1924,fastmcp,0,0,0,0,0,0
+redis/mcp-redis,652,4171db8ba6675c46ad1a7e9a3d1674b0fdf68e95,lowlevel mcp1,54,54,49,0,0,0
+featureform/enrichmcp,643,d69911bf256549fd4da2cc295a357f068c642efa,fastmcp lowlevel,0,0,0,0,0,0
+YichengYang-Ethan/oracle3-prediction-market-agent,643,0f207b326d33cf75eb79b176d5880a62d830f0d7,lowlevel mcp1 mcp2,14,7,0,0,7,0
+xr843/Master-skill,632,af91d497a51cdfdb3c6b07dd491e24b57e47e4df,,0,0,0,0,0,0
+dbt-labs/dbt-mcp,629,fba680249913fb493934c0fc7402b9a9dd21adbb,lowlevel mcp1,0,0,0,0,0,0
+andthattoo/mem-agent-mcp,627,2eabdbe551741734e0172dcc998e9e42715912fe,fastmcp,1,1,0,0,0,0
+WhiteNightShadow/camoufox-reverse-mcp,620,e423c3b4a63e92aee1238f6daac8a51fa645bc6e,mcp1,45,45,8,0,0,0
+oss-invisible/playwright_mcp,609,05c3492a9c7611c1052a9614f19d3d0619609aa2,mcp1,20,20,0,0,0,0
+chroma-core/chroma-mcp,606,98ff67589bdcc31b730a5415ff9529433f949077,mcp1,13,13,13,0,0,0
+kagisearch/kagimcp,588,750069686db0e2d8506305805f39e2c59309c9d0,fastmcp lowlevel,2,0,0,0,2,0
+vivekVells/mcp-pandoc,587,7df0519cd7d976d7c3be978852f6178da5a37035,lowlevel,0,0,0,0,0,0
+eyfel/mcp-server-solidworks,551,d2ac0a72ceec1979c32a5538f23c8fb24360fd77,lowlevel mcp2,47,0,0,0,47,44
+motherduckdb/mcp-server-motherduck,548,181ad176d09993b10d6aa6073810a30fe12623db,fastmcp,5,0,0,0,5,0
+MxIris-Reverse-Engineering/ida-mcp-server,548,74e2eb8082e4329b11a27ec420f46fbec16c8d9f,lowlevel,1,1,1,0,0,0
+Ikalus1988/MisakaNet,547,3a3eb8e34ae6cb349a9ca328e32022f3bc404035,,0,0,0,0,0,0
+lamaalrajih/kicad-mcp,545,98c9ea41cb393393a8bafd157a93e84431e00afb,fastmcp mcp1,18,13,0,3,5,1
+reading-plus-ai/mcp-server-data-exploration,544,0cd67660c2591f05fe8dfe5bf93c9d5b66c5b95d,lowlevel,1,1,1,0,0,0
+stuzero/pg-mcp-server,543,d693c43b3df7fdbaf8a5e4505f9fcafa6c577119,mcp1,5,5,1,0,0,0
+ythx-101/ask-search,539,901c1ec1f80704a0b0556c9281826d8b047ac581,mcp1,3,0,0,0,3,0
+pab1it0/prometheus-mcp-server,528,3075d504c5439bcd0e419d5e420a0f494c1d0dc2,fastmcp,6,6,0,0,0,0
+iusztinpaul/designing-real-world-ai-agents-workshop,527,ea4f6e949f66a3535e54ed02f345e2ec64b2176e,fastmcp,6,6,1,0,0,0
+concierge-hq/concierge,526,8b6d217cae7913cb4257ef1c81c9994360c56399,fastmcp lowlevel mcp1,1,1,0,0,0,0
+capture0x/AdStrike,526,0b316598c492aaa3b5eecfd5cc704f9b7c4c15af,lowlevel,1,1,0,0,0,0
+Accenture/mcp-bench,521,7a8eaeae83a842a2949080acc5473f65e1569daf,fastmcp lowlevel mcp1,262,101,26,19,161,25
+harish-gaggar/mcp-server-gateway,520,f9698059ef79a4e06681b16e7430e175d7f39792,lowlevel mcp1,16,0,0,0,16,7
+claude-world/notebooklm-skill,520,e6094355fb58d770b18312d57d3d045c425cb271,fastmcp,13,13,0,0,0,0
+Cranot/roam-code,519,25f3d71f8ceea53e65fcc1b3b5de5f73c90a7765,fastmcp,0,0,0,0,0,0
+salitronic/eda-agent,518,3a606c6f6bcebccd7253684e84680e8e6f562e18,lowlevel mcp1,1166,1166,452,39,0,0
+jkawamoto/mcp-youtube-transcript,513,9c74eeb135d958ee4ee7d660af61a63d188b9e09,mcp2,4,2,2,0,2,0
+dnakov/frida-mcp,512,f8003c7de69ca8fc13a019f0c9b6abcc61b1717c,mcp1,13,0,0,0,13,1
+healkeiser/fxhoudinimcp,510,4691db0124f405a4ee50a0fb9e37b4da3159b336,mcp1 mcp2,216,216,1,0,0,0
+QuantGeekDev/docker-mcp,505,6dada7feb35543c0d335b84a02559b5d55fe4b85,lowlevel,1,1,0,0,0,0
+oracle/mcp,497,25e3f8b9b774f30ca31d9640f6431b5d9fff0f99,fastmcp,385,4,0,0,381,18
+fosdickio/binary_ninja_mcp,492,8c5134ee46e2bf44f9a4d846bd971c3e39b3e306,mcp1,56,0,0,0,56,56
+MarkusPfundstein/mcp-gsuite,490,af509cf2d608537d69fd80981672c97a94116f05,lowlevel,1,1,1,0,0,0
+avansaber/seo-monster,486,700811aca2b9eb76bf734b7decec3dc2c026af20,lowlevel mcp2,17,0,0,0,17,0
+Gyoonus/deoptfuscator,484,7210dd68c488f4e988f3cb525abc31b1ad91087b,mcp1 mcp2,0,0,0,0,0,0
+FalkorDB/Auryn,484,3637262f9f6d979fe2d71c88cd8c94c01ece58ea,mcp2,0,0,0,0,0,0
+MeroZemory/ida-multi-mcp,482,a9e868de832cc44a66b9549572d40abc1416bfc3,,0,0,0,0,0,0
+modelcontextprotocol/create-python-server,476,b07744de4f10e92cfd1a98b51f7aac8ee5805d69,,0,0,0,0,0,0
+elara-labs/code-context-engine,476,75071156e08a145fab17c8ce30bb5f418286f434,lowlevel,1,1,0,1,0,0
+InditexTech/mcp-teams-server,474,663e85bb71e3f1c9ecc84cf6ef931df9b682a593,mcp2,6,6,0,0,0,0
+peakmojo/applescript-mcp,467,2efc108111ce37bce4d318fca3ff698c04345606,lowlevel,1,1,0,0,0,0
+Dominic789654/awesome-deepseek-harness,467,6680e7cb69be918826373b24e2ccd77dc89bdb54,,0,0,0,0,0,0
+sisig-ai/doctor,462,4860bdf425613180762c0b8e40f54734ecb2f66b,,0,0,0,0,0,0
+chenningling/Redbook-Search-Comment-MCP2.0,461,9ff7bb85c167a940b6962ce69ca6c30b0a1d40a1,fastmcp,7,7,0,0,0,0
+Wh1isper/mcp-email-server,460,987308c627a53134f405ed19988b556122fbe29b,lowlevel mcp1,21,21,4,0,0,0
+xang1234/stock-screener,459,9c6f1fc01bc76e62c30be0f38682000af5ef7da3,lowlevel mcp2,12,0,0,0,12,0
+baidu-maps/mcp,453,aca9b28924112106e261786abc2dadfc1b39dda4,mcp1,0,0,0,0,0,0
+cbcoutinho/nextcloud-mcp-server,449,72093e12e29d0d0b0d9e5911c5d051f4c751b7a3,lowlevel mcp2,167,167,0,0,0,0
+adhikasp/mcp-reddit,448,5dcae6742a5246a33dee6da2ad77e7b703715491,fastmcp,2,2,0,0,0,0
+enuno/unifi-mcp-server,444,e7029eb264ced83cd531fbffe54be54a3e86b86c,fastmcp,1,1,1,0,0,0
+JackKuo666/Google-Scholar-MCP-Server,443,738d60a4d69464731e7c5b3a61767c06ff2cec0d,mcp1,3,3,0,0,0,0
+Lyellr88/marm-memory,441,a8534dd2a3692947ba3089f810ff335f3f765f53,mcp1,13,13,0,0,0,0
+robcerda/monarch-mcp-server,439,6ae1caa09298dc80085ea9d33dd1bc6435b35929,lowlevel mcp1 mcp2,71,71,3,0,0,0
+drfccv/mcp-server-12306,438,c618315e8039cdf88508bd8d4ec2992049502392,lowlevel,0,0,0,0,0,0
+jumodada/Drissionpage-MCP-Server,434,140756ac4e70b0d70132359bb61f3750f608349f,lowlevel,0,0,0,0,0,0
+guaardvark/guaardvark,429,6901056427b75e5cc14ffd9c723d913ac023fc94,lowlevel,0,0,0,0,0,0
+Comfy-Org/comfy-mcp,428,e71ed2db72712034dfda29c5d63f8f31b8a87a67,lowlevel mcp2,44,17,0,1,27,26
+grll/mcpadapt,425,538cd85628b555ef4ad9392b7270b52274f444d4,mcp1,1,0,0,0,1,0
+ivnvxd/mcp-server-odoo,424,64b52df7ae3bb13cd6e07bebaf36913a1141ac48,lowlevel mcp2,17,17,0,0,0,0
+runekaagaard/mcp-alchemy,422,8df3eb56773fdbb71eb3b7e509fefa312b16793b,mcp2,4,0,0,0,4,0
+zhongweili/nanobanana-mcp-server,420,d75e3046dde58362fc33328036de806246f0aaed,fastmcp lowlevel,4,4,0,0,0,0
+joenorton/comfyui-mcp-server,416,960b051996128ca255592933f326b8d93ab28252,mcp1,15,0,0,0,15,3
+yyexee/ai-stock-screener,416,bea2e176639e04028752f60182775a4f1f51f640,,0,0,0,0,0,0
+Extelligence-ai/bagel,415,b5b4440fd2e0d1f855cd4aab133f367069fee6ac,mcp1 mcp2,25,0,0,0,25,1
+K-Dense-AI/claude-skills-mcp,410,72a7b502237cb3e697d3944be1b778498eed2d87,lowlevel mcp1,5,5,0,0,0,0
+intellectronica/skillz,410,7784a20500e21ba75712940bc05124830ea87a00,fastmcp,2,2,2,0,0,0
+AmajinXLab/gemini-pc-agent,410,966fe6705106a20e97bc6c3fd85c1b9d28fbf412,lowlevel mcp1,62,1,0,1,61,37
+Shelpuk-AI-Technology-Consulting/kindly-web-search-mcp-server,408,b74161f06791a8521f6b3b2276ad8a0e3ee4c48b,lowlevel mcp1,2,2,0,0,0,0
+RichardHan/mssql_mcp_server,407,ac8d7faf8a0e7fba9c63d7e2341abf0d93d047de,lowlevel,1,1,1,0,0,0
+Koomook/data-go-mcp-servers,407,dd27f99490400b31fa14f96045a138fa217580a4,lowlevel mcp1,21,21,0,0,0,0
+massive-com/mcp_massive,405,1e161a8c50b69bd467b092e0721e30908ab94eb6,mcp1,3,3,1,0,0,0
+aa0101181514/tw-legal-rag,402,b7bc2c2c5abe2baac7bdcf92cfa09d45242bd00d,,0,0,0,0,0,0
+mvilanova/intervals-mcp-server,401,cb1fbcac81095cf3e094e995decf04b8b1f259f8,mcp1,20,20,0,0,0,0
+onebirdrocks/ebook-mcp,400,d44056ec3f1ddead9c1500f94486d1e03efcf9b8,mcp1,10,0,0,0,10,0
+brycewang-stanford/StatsPAI,399,15026676dcac8d11c99e93091483ad762f1dc44c,,0,0,0,0,0,0
+Simon-Kansara/ableton-live-mcp-server,398,97e7585e212d1430493bf04b7af637d315227b02,mcp1,1,1,0,0,0,0
+stefanoamorelli/sec-edgar-mcp,397,86646eb0e23f84eb2b2d1a793c888ad63a8a82bc,mcp1,0,0,0,0,0,0
+mifsopo1/MifBlender,397,1083f6307a89b79501942f08b800860f44422249,lowlevel mcp1 mcp2,759,2,0,0,757,748
+getagentseal/agentseal,395,7c2a22891465ac4c00bd45f4a50c742aa4651275,,0,0,0,0,0,0
+gts360/django-mcp-server,394,0599c7d45a242519b6bdb63775bd07228c5f70d6,lowlevel,0,0,0,0,0,0
+ClickHouse/loom,393,6b59043e657883239233aab9a0651bc1646d843a,,0,0,0,0,0,0
+wiresage/mikrotik-mcp,390,16d41607781465fd96492a0fff4dc605cd6b4ed1,lowlevel mcp2,306,306,0,0,0,0
+aws/mcp-proxy-for-aws,383,8f7e4e866a630cbc539ced3c299e60683cc495ad,fastmcp,0,0,0,0,0,0
+assafelovic/gptr-mcp,383,63884773685b1f12c7f0d9e283b3d71a5b9b5fda,fastmcp,5,5,2,0,0,0
+awslabs/run-model-context-protocol-servers-with-aws-lambda,383,0376fff66a53bda0af042c907cc9c6e09671d881,,0,0,0,0,0,0
+karl-andres/fl-studio-mcp,382,ea97844ec5a01bfa6dbc85da75e1c36dfd35e98e,fastmcp,61,0,0,0,61,0
+vulnersCom/api,380,ee9f317b27a9dc971eb431d13bdfb1ca7a2d6ad6,fastmcp,8,8,0,0,0,0
+Alex2Yang97/yahoo-finance-mcp,378,b9c176547d3797b2196adeba0210ae67861ac589,mcp2,9,9,9,0,0,0
+gomarble-ai/facebook-ads-mcp-server,374,a3b555a12dff5b888b172ef9113dd1f36d69e525,mcp1,21,0,0,0,21,21
+PatrikFehrenbach/h1-brain,371,662e8eddb53995116c7e47e6b5b59a938a5742fe,mcp1,14,14,8,0,0,0
+loonghao/photoshop-python-api-mcp-server,369,e4407e341391320e42f92a78f8b35f321686b0bd,mcp1,0,0,0,0,0,0
+Coral-Protocol/Anemoi,369,457e8fcbd7710a66c1a600ad944f0665460d1354,lowlevel mcp1,0,0,0,0,0,0
+crow-hq/llm-wiki-v2,365,7363b4f4e841fa726f2e803d59b2ee434638bf97,lowlevel mcp2,0,0,0,0,0,0
+apache/doris-mcp-server,363,0ab0e11416a0284e277bf50f1689a7771e97a7e6,lowlevel,0,0,0,0,0,0
+gimp-mcp/gimp-mcp,356,b1901c0382feff32cd0ae4a6970db6ff647246e3,mcp2,0,0,0,0,0,0
+vishalsachdev/canvas-mcp,356,40074bdd9d8d48990b54903f85663a8b18775342,fastmcp,131,131,4,1,0,0
+ergut/mcp-logseq,354,0769877448a2be921c280689f7cf57694ed6b0a0,lowlevel,0,0,0,0,0,0
+voska/hass-mcp,352,613e7c8fd78c5e53b4c3858eb48562ef144a6b0d,mcp1,34,34,1,0,0,0
+carterlasalle/mac_messages_mcp,350,5ab9bb03e7ab58b9ef7d8627b5df36718e8a77c9,mcp1,18,2,0,1,16,7
+elusznik/mcp-server-code-execution-mode,347,27d23b8e2c7666c442708d02dbe4e838e9a63038,lowlevel,1,1,0,0,0,0
+synapseorch-ai/synapse-ai,345,db796af00f1d81f2130bd406e15566fc43cccad0,lowlevel,15,15,3,0,0,0
+fidetolabs/qanat,342,03f18d075098464e95dc1cc6315ed9e756290468,,0,0,0,0,0,0
+proxy-intell/facebook-ads-library-mcp,341,1204204852e12db5b4e4a4ba77431bd6b7f56f85,mcp1,9,0,0,0,9,5
+sunriseapps/imagesorcery-mcp,340,2f77957a0671a5cf30d90285c7024ae229d86917,fastmcp,17,0,0,0,17,0
+heizaheiza/Charles-mcp,338,eb5d0927739ab278cc8903e55e40160efee15c45,mcp1,34,27,2,0,7,0
+rhel-lightspeed/linux-mcp-server,337,3a0e72933ce72e0a8c9354e06536df66e0fce51c,fastmcp,30,30,3,3,0,0
+Omar-V2/mcp-ical,337,6746f872e8c26ec4f404a2af7a5dc897603d541d,mcp1,4,4,4,0,0,0
+sepehr071/iran-mcp,336,206ef35f03d7c902e15e76aec8067c95bd378b7f,,0,0,0,0,0,0
+readwiseio/readwise-skills,336,2d1ce9627c611d24f510dfc2e05a123fa509d2f6,,0,0,0,0,0,0
+volcengine/mcp-server,336,f3f627d03cd32ba970bc299aff608d9fb9da1dd6,fastmcp lowlevel mcp1 mcp2,971,240,169,10,731,33
+bartolli/mcp-llm-bridge,333,82bd2fa2ee5c8690e718edac544e223c962405db,,0,0,0,0,0,0
+escape9th/x-post-reader,330,ff67d14ada6bc906640520a9d5de93a2c8cc18d8,mcp1,11,0,0,0,11,0
+cr7258/elasticsearch-mcp-server,328,893fa137d90ec0c67f6f9b43490d4275577517bb,fastmcp,20,0,0,0,20,0
+KyaniteLabs/kinocut,328,d9fa166bf677f6e29ede45be929c493094c7580e,lowlevel mcp1,210,10,0,2,200,20
+es-ine/mcp,326,547e52c8e1af60a00a3e895a5f32af3e0cfc0ef8,mcp2,5,5,0,0,0,0
+hemanth/paws-on-mcp,326,4714b37d81d343f339bde711f15697d0456ea511,mcp1,6,0,0,0,6,4
+RamsesAguirre777/facebook-ads-library-mcp,322,ea3c877855c16fb4594f640634d06f85e414eadb,fastmcp,2,0,0,0,2,0
+oaslananka/kicad-mcp-pro,321,d5db1ef082c5dce3530ee061b3dbdebedc148b8c,lowlevel mcp2,332,4,0,0,328,38
+benjaminr/chrome-devtools-mcp,319,80f42a58bdf25c5cf3593ebed56decd1c6ab0bc7,mcp1,47,47,3,0,0,0
+Tencent/wave-mcp,319,c1fdbf0a9b3b66c5251b94351943031e3132d97a,mcp2,0,0,0,0,0,0
+kLOsk/adloop,319,f56e6d4982dbef1808702dd1a46b69ef57468c2c,fastmcp lowlevel,0,0,0,0,0,0
+lyonzin/knowledge-rag,319,668cbf6e7cbb9c4b12805097956ff1b5b3922141,mcp2,13,0,0,0,13,0
+jin-bo/agentao,318,a37ceaa14472d07286dd0c070f361fcffd4e35d2,,0,0,0,0,0,0
+codeofaxel/Kiln,318,27e067c951503b666152df6608a4cc618555dd43,lowlevel mcp1 mcp2,434,3,1,1,431,149
+Rudra-ravi/wikipedia-mcp,317,88579193daa42cd9c6d95492448a3b2785d4fbf9,fastmcp,0,0,0,0,0,0
+adhikasp/mcp-git-ingest,315,58de4481e1aa23956e8197a865388bb48ad1b2cb,fastmcp,2,0,0,0,2,0
+ykarapazar/word-mcp-live,315,9d5324a2b884149e76d05026615ca60a084396cf,fastmcp,120,0,0,0,120,0
+jsonallen/perplexity-mcp,312,e001e5e245e14481d77dc6f19d73ce623295d022,lowlevel,1,1,0,0,0,0
+disler/aider-mcp-server,311,b2516fa466d0d851932da92ee6d0e66946db9efc,lowlevel,1,1,1,1,0,0
+wrale/mcp-server-tree-sitter,311,10c78c9d8aaf10d26ba550edbcdb822e87147bf8,mcp1,26,0,0,0,26,0
+FradSer/mcp-server-mas-sequential-thinking,310,a71bde2a33059a93dc475c528e3d698f0eb03681,mcp2,1,1,0,0,0,0
+echelon-ai-labs/servicenow-mcp,308,06250607bdfc814f9bb56551bba16c3a7fb5a8c9,lowlevel mcp1,0,0,0,0,0,0
+alokemajumder/Wazuh-MCP-Server,308,d3b395c21405b3bcf456ca9351799ef33fe76edd,,0,0,0,0,0,0
+spkane/freecad-addon-robust-mcp-server,305,beddb6aed03cb43847e425731d8c58cd0befa3d6,lowlevel mcp2,148,148,0,0,0,0
+NapthaAI/automcp,304,19044443371570218ea60ff089bcd40318be1cae,,0,0,0,0,0,0
+agoda-com/api-agent,303,ff5c5a98fb974c1417018a0f3be633058928f77a,fastmcp,1,1,0,0,0,0
+Snowflake-Labs/mcp,302,662cb486395d79ab1ad0b3538f933fe6a686ce7c,fastmcp,16,0,0,0,16,0
+sidharthrajaram/mcp-sse,302,64f9400214e55a9192737555016987d732be570b,lowlevel mcp1,2,2,0,0,0,0
+Riley-Coyote/mnemos-mcp,302,721eb238f49d38e3b30470afcee9174c88f056b3,mcp1 mcp2,35,0,0,0,35,19
+jacepark12/ticktick-mcp,301,f8100993c1a380066dc03ef350cbc874f884976c,mcp1,22,22,22,22,0,0
+Arindam200/reddit-mcp,301,5c5636371315386dfcf4cea73123ea4f6c06842a,mcp1,15,0,0,0,15,0
