@@ -3,8 +3,8 @@
 An `async def` tool that does blocking work stops the whole MCP server until it finishes. I checked how common that is in popular open-source Python projects, using their code from 23 December 2026.
 
 - 291 Python projects on GitHub match "mcp server" and have more than 300 stars. 134 of them define async MCP tools, 5,488 in total.
-- **In 26 of the 134 projects (19%), at least one async tool blocks the server in normal use.** Each one was checked against the source, and `findings.csv` has the locations. The real number is higher, because the scanner misses some blocking calls.
-- 1,358 of the async tools (25%) never await anything. They're in 57 projects, but five large projects have 77% of them. In more than half of the 134 projects there are none.
+- **In 24 of the 134 projects (18%), at least one async tool blocks the server in normal use.** Each one was checked against the source, and `findings.csv` has the locations. The real number is higher, because the scanner misses some blocking calls.
+- 1,059 of the async tools (19%) never await anything and aren't moved to a thread either. They're in 55 projects, but five large projects have 78% of them. In more than half of the 134 projects there are none.
 
 Article: https://www.abhinavbuilds.online/writing/async-mcp-tools-freeze-servers/
 
@@ -43,8 +43,9 @@ Low-level servers are different. The SDK awaits a `@server.call_tool()` handler,
 
 1. `study.py` finds functions registered with `@<server>.tool` or `@<server>.call_tool` in projects that import `mcp.server` or `fastmcp`. Tests, examples, docs, scripts and benchmarks are skipped.
 2. It follows direct calls from each tool into helpers in the same project, and looks for blocking calls with the rules of [codehound](https://github.com/kratos0718/codehound). A function that is only passed along, for example to `asyncio.to_thread`, isn't followed.
-3. It flagged async tools in 26 projects. Each was then checked against the source: 15 block in normal use, 5 only on the first call, 5 only in rare or very short cases, and 1 couldn't be confirmed.
-4. From each of the 57 projects with async tools that never await, one random tool was picked and its code checked. 21 did slow outside work (network, database or another program). The scanner had flagged only 5 of those 21. This added 11 projects, which makes 26.
+3. It flagged async tools in 26 projects. Each was then checked against the source: 14 block in normal use, 5 only on the first call, 5 only in rare or very short cases, 1 already runs every tool in a thread, and 1 couldn't be confirmed.
+4. From each of the 57 projects with async tools that never await, one random tool was picked and its code checked. 21 did slow outside work (network, database or another program). In 2 of those the server already runs every tool in a thread, so 19 block. The scanner had flagged only 4 of those 19. This added 10 projects, which makes 24.
+5. In all 24 projects, and in every project with async tools that never await, the custom server classes and tool decorators were checked for a wrapper that moves tools to a thread. Two projects have one: garmin_mcp and aseprite-mcp.
 
 ## Files
 
@@ -60,8 +61,13 @@ To repeat the scan, clone each project in `projects.csv` at its commit into `rep
 - Projects that register tools in other ways aren't counted.
 - Libraries the scanner doesn't know, such as `boto3` or a database driver, are only counted if they came up in the random sample. It also misses calls it can't trace, even to libraries it knows.
 - 202 files couldn't be parsed and were skipped.
-- The findings come from the source code. The 26 projects weren't run.
-- A big project counts once, however many tools it has. One project has 1,166 of the 5,488 async tools. Without it, 21% never await.
+- The findings come from the source code. The 24 projects weren't run.
+- `study.py` can't see a wrapper that moves every tool to a thread. If your server has one, ignore its warnings. `projects.csv` has the raw scanner counts, so it includes those two projects.
+- A big project counts once, however many tools it has. One project has 1,166 of the 5,488 async tools. Without it, 14% never await.
 - For a server with a single local user, the effect is smaller: it delays parallel tool calls, pings and cancellations, but no other users.
+
+## Correction
+
+24 December 2026: the first version said 26 projects and 25% of tools. Two projects, garmin_mcp and aseprite-mcp, had already fixed this with a wrapper around every tool, and the first check missed it.
 
 MIT license.

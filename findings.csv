@@ -1,9 +1,7 @@
 when,found_by,repo,stars,commit,example_tool,tool_location,blocking_call,tools_flagged
 normal use,scanner,awslabs/mcp,10062,732e1def916c7e871847ec3462daa6c1ae0b248c,execute_query,src/prometheus-mcp-server/awslabs/prometheus_mcp_server/server.py:480,requests.Session().send at src/prometheus-mcp-server/awslabs/prometheus_mcp_server/server.py:303,17
 normal use,reading a random sample,MarkusPfundstein/mcp-obsidian,4588,5ee0b84fa8319fd2fdf0db0ee1febb065e712a15,call_tool,src/mcp_obsidian/server.py:67,requests to the Obsidian REST API,
-normal use,reading a random sample,Taxuspt/garmin_mcp,1668,479a332f621787fc84123039c2abab5f4eb4a993,get_fitnessage_data,src/garmin_mcp/training.py:878,garminconnect (network),
 normal use,scanner,Rimagination/scansci-pdf,1339,41c6388cbee19b011235e25bde9fe343c23a8b87,get_paper_metadata,src/scansci_pdf/mcp_server.py:121,requests.get at src/scansci_pdf/institutional/sources/unpaywall.py:36,1
-normal use,scanner,diivi/aseprite-mcp,1262,a7cda6ae73e288007df83e0b100248b26dc57d3f,compare_snapshots,aseprite_mcp/tools/snapshots.py:99,subprocess.run at aseprite_mcp/core/commands.py:75,132
 normal use,scanner,runesleo/x-reader,1043,70346fb04435c406811d8d775a7b9708878e9095,read_url,x_reader/mcp_server.py:53,requests.post at x_reader/fetchers/youtube.py:347,1
 normal use,scanner,rohitg00/kubectl-mcp-server,978,c825c2b261ca0e05a0ad226ef2b348881cc40a9a,create_backup,kubectl_mcp_tool/tools/backup.py:722,subprocess.run at kubectl_mcp_tool/crd_detector.py:143,35
 normal use,reading a random sample,disler/just-prompt,735,8e6e188b21df939d890f05237fd7c20133b659b2,call_tool,src/just_prompt/server.py:155,waits for LLM providers in a thread pool with future.result(),
@@ -36,3 +34,5 @@ rare or very short,scanner,ffroliva/gflow-cli,2503,14ecb78ace9645a38de26286e4b2b
 rare or very short,scanner,U-C4N/Autocad-MCP,690,1a8c3415a83bfdbfd491211fb30ffc43b16c291e,drawing_deliver,server.py:8929,subprocess.run at engineering/delivery.py:155,1
 rare or very short,scanner,AmajinXLab/gemini-pc-agent,410,966fe6705106a20e97bc6c3fd85c1b9d28fbf412,run_command,server.py:602,time.sleep at security.py:213,1
 not confirmed,scanner,KyaniteLabs/kinocut,328,d9fa166bf677f6e29ede45be929c493094c7580e,sound_voice_batch,kinocut/server_tools_sound.py:45,subprocess.run at kinocut_sound/public/dub_process.py:46,2
+already runs in a thread,reading a random sample,Taxuspt/garmin_mcp,1668,479a332f621787fc84123039c2abab5f4eb4a993,get_fitnessage_data,src/garmin_mcp/training.py:878,garminconnect (network); every tool goes through a thread wrapper in src/garmin_mcp/__init__.py,
+already runs in a thread,scanner,diivi/aseprite-mcp,1262,a7cda6ae73e288007df83e0b100248b26dc57d3f,compare_snapshots,aseprite_mcp/tools/snapshots.py:99,subprocess.run at aseprite_mcp/core/commands.py:75; every tool goes through a thread wrapper in aseprite_mcp/__init__.py,132

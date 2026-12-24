@@ -8,7 +8,7 @@ chigwell/telegram-mcp,disable_incoming_feed,telegram_mcp/tools/events.py,1307,no
 chroma-core/chroma-mcp,chroma_add_documents,src/chroma_mcp/server.py,333,yes,no
 codeofaxel/Kiln,check_orientation,kiln/src/kiln/server.py,19089,yes,yes
 coleam00/mcp-mem0,search_memories,src/main.py,96,yes,no
-diivi/aseprite-mcp,create_canvas,aseprite_mcp/tools/canvas.py,8,yes,yes
+diivi/aseprite-mcp,create_canvas,aseprite_mcp/tools/canvas.py,8,"yes, already in a thread",yes
 disler/aider-mcp-server,call_tool,src/aider_mcp_server/server.py,319,yes,yes
 disler/just-prompt,call_tool,src/just_prompt/server.py,155,yes,no
 enuno/unifi-mcp-server,health_check,src/main.py,930,no,no
@@ -46,7 +46,7 @@ sirkirby/unifi-mcp,protect_recent_events,apps/protect/src/unifi_protect_mcp/tool
 stickerdaniel/linkedin-mcp-server,get_session_status,linkedin_mcp_server/server.py,399,no,yes
 stuzero/pg-mcp-server,connect,server/tools/connection.py,13,no,no
 synapseorch-ai/synapse-ai,call_tool,backend/tools/personal_details.py,30,no,no
-Taxuspt/garmin_mcp,get_fitnessage_data,src/garmin_mcp/training.py,878,yes,no
+Taxuspt/garmin_mcp,get_fitnessage_data,src/garmin_mcp/training.py,878,"yes, already in a thread",no
 taylorwilsdon/google_workspace_mcp,generate_trigger_code,gappsscript/apps_script_tools.py,1599,no,no
 U-C4N/Autocad-MCP,template_list,server.py,7404,no,no
 vishalsachdev/canvas-mcp,format_accessibility_summary,src/canvas_mcp/tools/accessibility.py,204,no,no
