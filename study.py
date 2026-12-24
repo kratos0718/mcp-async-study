@@ -1,7 +1,7 @@
 """Find MCP tools that can freeze their server.
 
-    python study.py path/to/your/server     check one project
-    python study.py --all                   repeat the study (see README)
+    mcp-freeze-check [path]     check one project (default: this folder)
+    python study.py --all       repeat the study (see README)
 
 For every tool: does it ever await anything, and can it reach a call that blocks its thread?
 
@@ -215,24 +215,38 @@ def study(name, stars, root):
 def one(row):
     return study(row["repo"], int(row["stars"]), Path("repos") / row["repo"].replace("/", "__"))
 
+def def_blocks_too(r):
+    """mcp 1.x and fastmcp 2.x also run plain def tools on the event loop."""
+    return "mcp1" in r["framework"] or any(v.split(".")[0] in "012" for k, vs in r["lock"].items() if k.startswith("fastmcp") for v in vs)
+
 def check(root):
     r = study(root.name, 0, root)
+    if not r["tools"]:
+        print("No MCP tools found. This looks for @server.tool and @server.call_tool in code that imports mcp.server or fastmcp.")
+        return
     tools = [t for t in r["tools"] if t["async"]]
+    old = def_blocks_too(r)
     for t in tools:
         if t["blocks"]:
             what, file, line, chain = t["blocks"][0]
             print(f"BLOCKS        {t['file']}:{t['line']} {t['name']}: {what}() at {file}:{line}" + (f" via {' > '.join(chain[1:])}" if chain[1:] else ""))
         elif not t["awaits"]:
-            fix = "keep async, and move slow work to a thread" if t["kind"] == "call_tool" else "use a plain def, or move slow work to a thread"
+            fix = "keep async, and move slow work to a thread" if old or t["kind"] == "call_tool" else "use a plain def, or move slow work to a thread"
             print(f"NEVER AWAITS  {t['file']}:{t['line']} {t['name']}: {fix}")
     print(f"{len(r['tools'])} tools, {len(tools)} async, {sum(bool(t['blocks']) for t in tools)} reach a blocking call, {sum(not t['awaits'] for t in tools)} never await")
+    if old: print("This project uses mcp 1.x or fastmcp 2.x, where a plain def tool blocks the server too.")
 
-if __name__ == "__main__":
-    if len(sys.argv) != 2: sys.exit(__doc__)
-    if sys.argv[1] != "--all":
-        check(Path(sys.argv[1]).resolve())
+def main():
+    args = sys.argv[1:] or ["."]
+    if len(args) != 1 or args[0] in ("-h", "--help"): sys.exit(__doc__)
+    if args[0] != "--all":
+        root = Path(args[0]).resolve()
+        if not root.is_dir(): sys.exit(f"{args[0]} is not a folder")
+        check(root)
     else:
         import csv
         from multiprocessing import Pool
         with Pool(3) as p, open("results.jsonl", "w") as out:
             for r in p.imap_unordered(one, csv.DictReader(open("projects.csv"))): out.write(json.dumps(r) + "\n")
+
+if __name__ == "__main__": main()

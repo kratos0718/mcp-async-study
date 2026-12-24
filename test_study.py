@@ -1,7 +1,7 @@
 import tempfile
 import textwrap
 from pathlib import Path
-from study import Repo, awaits
+from study import Repo, awaits, def_blocks_too
 d = Path(tempfile.mkdtemp())
 (d/"pkg").mkdir(); (d/"pkg/__init__.py").write_text("")
 (d/"pkg/api.py").write_text("import requests\ndef get():\n    return requests.get('x')\nclass C:\n    def __init__(self):\n        self.s = requests.Session()\n    def f(self):\n        return self.s.get('x')\nclient = C()\n")
@@ -49,3 +49,9 @@ def test_reaches_blocking_calls():
 
 def test_never_awaits():
     assert never == {"direct", "helper", "module", "method", "imported_obj", "plain"}
+
+def test_old_versions():
+    assert def_blocks_too({"framework": ["mcp1"], "lock": {}})
+    assert def_blocks_too({"framework": ["fastmcp"], "lock": {"fastmcp": ["2.14.7"]}})
+    assert not def_blocks_too({"framework": ["fastmcp"], "lock": {"fastmcp": ["4.2.11"], "mcp": ["1.30.0"]}})
+    assert not def_blocks_too({"framework": ["mcp2"], "lock": {}})

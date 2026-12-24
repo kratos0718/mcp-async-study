@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-async-study"
+version = "1.0.0"
+description = "Find MCP tools that can freeze their server"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["codehound @ git+https://github.com/kratos0718/codehound@66761cb"]
+
+[project.scripts]
+mcp-freeze-check = "study:main"
+
+[tool.setuptools]
+py-modules = ["study"]

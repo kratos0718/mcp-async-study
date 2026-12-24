@@ -2,3 +2,5 @@ repos/
 results.jsonl
 __pycache__/
 .pytest_cache/
+build/
+*.egg-info/

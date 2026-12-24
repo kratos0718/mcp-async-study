@@ -10,14 +10,17 @@ Article: https://www.abhinavbuilds.online/writing/async-mcp-tools-freeze-servers
 
 ## Check your own server
 
+With [uv](https://docs.astral.sh/uv/), run this in your server's folder:
+
 ```bash
-pip install -r requirements.txt
-python study.py path/to/your/server
+uvx --from git+https://github.com/kratos0718/mcp-async-study mcp-freeze-check
 ```
+
+It only reads the code and doesn't run your server. Without uv, use `pip install git+https://github.com/kratos0718/mcp-async-study`, then `mcp-freeze-check`.
 
 ```
 BLOCKS        ticktick_mcp/src/server.py:942 create_subtask: requests.delete() at ticktick_mcp/src/ticktick_client.py:169 via create_subtask > _make_request
-NEVER AWAITS  src/tools/json.py:78 json_del: use a plain def, or move slow work to a thread
+NEVER AWAITS  server.py:518 get_recommendations: use a plain def, or move slow work to a thread
 ```
 
 These two lines are from two different projects. `BLOCKS` names one of the blocking calls the tool can reach, which may not be the one it uses most. `NEVER AWAITS` is a hint. If the tool only does quick work in memory, it's harmless.
