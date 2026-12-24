@@ -57,7 +57,7 @@ Low-level servers are different. The SDK awaits a `@server.call_tool()` handler,
 - `projects.csv`: all 291 projects, with the exact commit and the counts
 - `bench.py`: the timing test. Run `python bench.py sdk1`, `sdk2`, or `fastmcp` with that version installed
 
-To repeat the scan, clone each project in `projects.csv` at its commit into `repos/<owner>__<name>`, then run `python study.py --all`.
+To repeat the scan, clone each project in `projects.csv` at its commit into `repos/<owner>__<name>`, then run `pip install -r requirements.txt` and `python study.py --all`.
 
 ## Limits
 
