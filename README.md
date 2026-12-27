@@ -4,7 +4,7 @@ An `async def` tool that does blocking work stops the whole MCP server until it 
 
 - 291 Python projects on GitHub match "mcp server" and have more than 300 stars. 134 of them define async MCP tools, 5,488 in total.
 - **In 24 of the 134 projects (18%), at least one async tool blocks the server in normal use.** Each one was checked against the source, and `findings.csv` has the locations. The real number is higher, because the scanner misses some blocking calls.
-- 1,059 of the 5,182 async tools outside the two wrapper projects (20%) never await anything and aren't moved to a thread either. They're in 55 projects, but five large projects have 78% of them. In more than half of the 134 projects there are none.
+- 1,059 of the 5,182 async tools outside the two wrapper projects (20%) never await anything and aren't moved to a thread either. They're in 55 projects, but five projects have 78% of them. In more than half of the 134 projects there are none.
 
 Article: https://www.abhinavbuilds.online/writing/async-mcp-tools-freeze-servers/
 
@@ -59,7 +59,7 @@ Low-level servers are different. The SDK awaits a `@server.call_tool()` handler,
 
 To repeat the scan, clone each project in `projects.csv` at its commit into `repos/<owner>__<name>`, then run `pip install -r requirements.txt` and `python study.py --all`.
 
-`--all` writes `results.jsonl` only. Per project, count the async tools (`async` true), the ones that never await (`awaits` false) and the ones that reach a blocking call (`blocks` not empty). The step from `results.jsonl` to the three CSV files isn't in this repo yet, and `study.py` doesn't drop the two wrapper projects: method step 5 handles them outside the script.
+`--all` writes `results.jsonl` only. The counting is per tool entry inside each project record: go through the `tools` list of each project and count the async tools (`async` true), the ones that never await (`awaits` false) and the ones that reach a blocking call (`blocks` not empty). The step from `results.jsonl` to the three CSV files isn't in this repo yet, and `study.py` doesn't drop the two wrapper projects: method step 5 handles them outside the script.
 
 ## Limits
 
