@@ -4,7 +4,7 @@ An `async def` tool that does blocking work stops the whole MCP server until it 
 
 - 291 Python projects on GitHub match "mcp server" and have more than 300 stars. 134 of them define async MCP tools, 5,488 in total.
 - **In 24 of the 134 projects (18%), at least one async tool blocks the server in normal use.** Each one was checked against the source, and `findings.csv` has the locations. The real number is higher, because the scanner misses some blocking calls.
-- 1,059 of the async tools (19%) never await anything and aren't moved to a thread either. They're in 55 projects, but five large projects have 78% of them. In more than half of the 134 projects there are none.
+- 1,059 of the 5,182 async tools outside the two wrapper projects (20%) never await anything and aren't moved to a thread either. They're in 55 projects, but five large projects have 78% of them. In more than half of the 134 projects there are none.
 
 Article: https://www.abhinavbuilds.online/writing/async-mcp-tools-freeze-servers/
 
@@ -66,7 +66,7 @@ To repeat the scan, clone each project in `projects.csv` at its commit into `rep
 - 202 files couldn't be parsed and were skipped.
 - The findings come from the source code. The 24 projects weren't run.
 - `study.py` can't see a wrapper that moves every tool to a thread. If your server has one, ignore its warnings. `projects.csv` has the raw scanner counts, so it includes those two projects.
-- A big project counts once, however many tools it has. One project has 1,166 of the 5,488 async tools. Without it, 14% never await.
+- A big project counts once, however many tools it has. One project has 1,166 of the 5,488 async tools. Without it and the two wrapper projects, 15% never await (607 of 4,016).
 - For a server with a single local user, the effect is smaller: it delays parallel tool calls, pings and cancellations, but no other users.
 
 ## Correction
