@@ -59,6 +59,8 @@ Low-level servers are different. The SDK awaits a `@server.call_tool()` handler,
 
 To repeat the scan, clone each project in `projects.csv` at its commit into `repos/<owner>__<name>`, then run `pip install -r requirements.txt` and `python study.py --all`.
 
+`--all` writes `results.jsonl` only. Per project, count the async tools (`async` true), the ones that never await (`awaits` false) and the ones that reach a blocking call (`blocks` not empty). The step from `results.jsonl` to the three CSV files isn't in this repo yet, and `study.py` doesn't drop the two wrapper projects: method step 5 handles them outside the script.
+
 ## Limits
 
 - Projects that register tools in other ways aren't counted.
