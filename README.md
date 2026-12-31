@@ -8,6 +8,8 @@ An `async def` tool that does blocking work stops the whole MCP server until it 
 
 Article: https://www.abhinavbuilds.online/writing/async-mcp-tools-freeze-servers/
 
+A second check is in [`startup-check/`](startup-check): which of 16 popular servers still start on a fresh install.
+
 ## Check your own server
 
 With [uv](https://docs.astral.sh/uv/), run this in your server's folder:

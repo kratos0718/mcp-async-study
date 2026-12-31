@@ -1,0 +1,17 @@
+project,tested_as,stars_2026_12_31,result_2026_12_24_mcp_2.4.1,result_2026_12_31_mcp_2.4.1,with_mcp_1.30.0,status_2026_12_31,link
+GongRzhe/Office-PowerPoint-MCP-Server,PyPI 2.0.7,1861,import error,import error,starts (37 tools),archived,
+mukul975/cve-mcp-server,source d666bac,2243,import error,import error,starts (28 tools),reported,https://github.com/mukul975/cve-mcp-server/issues/18
+xing5/mcp-google-sheets,PyPI 0.6.3,1032,import error,import error,past the import error; then needs a Google login,reported,https://github.com/xing5/mcp-google-sheets/issues/86
+alexander-zuev/supabase-mcp-server,PyPI 0.4,836,import error,import error,starts (12 tools),no longer maintained (README),
+concierge-hq/concierge,PyPI concierge-sdk 0.8.0,526,import error,import error,import concierge works,fix sent,https://github.com/concierge-hq/concierge/pull/112
+dnakov/frida-mcp,PyPI 0.1.1,515,import error,import error,starts (13 tools),no report found,
+JackKuo666/Google-Scholar-MCP-Server,source 738d60a,442,import error,import error,past the import error; then fails on a bibtexparser import,no report found,
+massive-com/mcp_massive,source tag v0.10.0,406,import error,import error,starts (3 tools),reported,https://github.com/massive-com/mcp_massive/issues/110
+gomarble-ai/facebook-ads-mcp-server,source 4d4da12 on 31 December,376,import error,starts (21 tools; now installs mcp 1.30.0),starts (21 tools),fixed 28 December,https://github.com/gomarble-ai/facebook-ads-mcp-server/pull/37
+PatrikFehrenbach/h1-brain,source 662e8ed,371,import error,import error,starts (14 tools; empty reports database),fix sent,https://github.com/PatrikFehrenbach/h1-brain/pull/8
+heizaheiza/Charles-mcp,PyPI 3.0.3,338,import error,import error,starts (31 tools),fix sent,https://github.com/heizaheiza/Charles-mcp/pull/24
+hemanth/paws-on-mcp,source 4714b37,326,import error,import error,starts (HTTP server),no report found,
+wrale/mcp-server-tree-sitter,PyPI 0.7.0,311,import error,import error,past the import error; then fails on a tree_sitter_language_pack import,archived,
+neka-nat/freecad-mcp,PyPI 0.1.35,3946,starts,starts (23 tools),not needed,supports both versions,
+dondai1234/master-fetch,PyPI hound-mcp 13.2.0,913,starts,starts (6 tools),not needed,uses the new API,
+Gyoonus/deoptfuscator,PyPI 2.5.0,488,starts,starts (8 tools),not needed,supports both versions,
